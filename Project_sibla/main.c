@@ -5,7 +5,7 @@
 #include "draw.h"
 #include "user.h"
 
-void screen() {
+void UserMenu() {
 
 	system("cls");
 
@@ -52,11 +52,11 @@ main:
 			printf("아이디 또는 비밀번호가 틀렸습니다. Enter를 누르면 메인 화면으로 돌아갑니다.\n");
 			ch = getchar();
 			if (ch == "\n") {
-				goto main;
+				goto main; // 여기 해결이 안됨
 			}
 		}
 		else if (judge == LOGIN_SUCCESS) {
-			screen();
+			UserMenu();
 		}
 		else if (judge == ERR) {
 			printf("파일을 열 수 없어 프로그램을 강제 종료합니다.\n");

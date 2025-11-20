@@ -12,8 +12,11 @@ void make_account() {
 
 	srand(time(NULL));
 
-	int new_account = rand() % 100000;
+    char new_account[15] = rand() % 1000000;
+	// 계좌 번호 중복 확인 코드 필요
+	printf("새로운 계좌의 고유 번호 : %d", new_account);
 
+	fprintf(fp, "%s %s\n", login_phone, new_account);
 
 	fclose(fp);
 }

@@ -5,10 +5,10 @@
 
 char login_phone[50];
 
-int login() {
+int login() { // 로그인 할 때 비밀번호 은닉 시키는 코드 새로 만들어야댐
 
     FILE* fp;
-    errno_t err; // 다시 보기
+    errno_t err; // 여기 코드 다시 확인하기
 
     char file_id[50], file_pw[50], name[50], phone[50];
     char input_id[50], input_pw[50];
@@ -88,15 +88,11 @@ int sign_up() {
     gotoxy(14, 13);
     scanf("%s", phone);
 
+    // 여기에 회원가입 시 중복되는 아이디 체크하는 코드 필요함
+
     fprintf(fp, "%s %s %s %s\n", id, pw, ini, phone);
 
     fclose(fp);
 
     return COMPLETE;
 }
-
-
-
-
-// 정윤이한테 적당한 소스파일을 학습시켜야댐 ㅇㅇ
-// 너무 쉬운것도 안되고 어려운건 내가 했다고 둘러대기
